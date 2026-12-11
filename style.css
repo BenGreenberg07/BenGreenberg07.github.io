@@ -170,10 +170,8 @@ h2 { font-size: 24px; letter-spacing: -.02em; font-weight: 700; margin: 0; }
   border: 1px solid var(--line); color: var(--text);
 }
 
-/* ---------- footer ---------- */
-footer { padding: 36px 0 56px; margin-top: 36px; border-top: 1px solid var(--line); color: var(--faint); font-size: 13px; }
-footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
-footer a { color: var(--muted); }
+/* ---------- page end ---------- */
+main.wrap { padding-bottom: 56px; }
 
 /* ---------- lightbox ---------- */
 .lightbox {
@@ -241,7 +239,7 @@ section { padding-top: 24px; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   html { scroll-padding-top: 0; }
   body { font-size: 10pt; line-height: 1.45; background: #fff; }
-  .topbar, .lightbox, .links, .thumb .hint, .thumb .alt, .thumb video, footer { display: none !important; }
+  .topbar, .lightbox, .links, .thumb .hint, .thumb .alt, .thumb video { display: none !important; }
   /* the PDF is a projects portfolio: the resume covers the rest */
   .callout, #publications, #experience, #skills, .sec-head .count, .sec-sub { display: none !important; }
   .entry.print-block { display: grid; }
@@ -300,7 +298,7 @@ section { padding-top: 24px; }
   .entry, .job { border-top: 0 !important; }
   .clubs { grid-template-columns: 1fr 1fr; }
 
-  footer { margin-top: 14px; padding: 8px 0 0; font-size: 8.5pt; }
+  main.wrap { padding-bottom: 0; }
 }
 
 /* ---------- blimp loop + viewer ---------- */
