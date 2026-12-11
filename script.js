@@ -45,6 +45,7 @@
     if (alt) list.push({ src: alt.src, alt: alt.alt, cap: alt.dataset.caption || alt.alt });
     if (el.dataset.second) list.push({ src: el.dataset.second, alt: el.dataset.secondAlt, cap: el.dataset.secondCaption || el.dataset.secondAlt });
     if (el.dataset.secondVideo) list.push({ video: el.dataset.secondVideo, alt: el.dataset.secondAlt, cap: el.dataset.secondCaption });
+    if (el.dataset.thirdVideo) list.push({ video: el.dataset.thirdVideo, alt: el.dataset.thirdAlt, cap: el.dataset.thirdCaption });
     return list;
   }
   function show(i) {
